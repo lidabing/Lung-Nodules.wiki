@@ -6,4 +6,6 @@
       * 探测有用的信息的区域，放弃无用信息的区域
       * 为了加快速度，我们建立了一个模型，用于识别出现异常的扫描区域
    * Predict nodule attributes
+       * diameter, lobulation, spiculation, and malignancy
+       * 
    * Aggregate nodule attribute predictions into a global patient-level diagnosis forecast
